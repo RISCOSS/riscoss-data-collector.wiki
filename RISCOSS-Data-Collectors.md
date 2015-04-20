@@ -20,9 +20,9 @@ The DataCollectorManager will take each field from the DataCollector XWiki Objec
 # DataCollector Output
 
 When a DataCollector runs, it outputs it's result to standard output. The output begins with 
-`-----BEGIN RISK DATA-----` 
-and ends with 
-`-----END RISK DATA-----`
+`-----BEGIN RISK DATA-----` <br>
+and ends with  <br>
+`-----END RISK DATA-----` <br>
 anything not between these two markers is ignored by the DomainManager.
 
 The content between these markers is a JSON Array structure which is placed verbatum into the Risk Data Respository. The content of the array is a set of structures, each structure has three elements. An "id" which is the identifier of the data point, a "target" which is equal to the input "targetEntity", a "type"
