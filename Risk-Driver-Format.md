@@ -32,6 +32,9 @@ Rules for running data collection to perform risk analysis:
 ## NUMBER
 `NUMBER` is a simple integer or decimal value based on it's meaning.
 
+## DATE
+`DATE` is 
+
 ## DISTRIBUTION
 A `DISTRIBUTION` is an array of decimal numbers, the sum of these numbers must be equal to one.
 
