@@ -1,4 +1,5 @@
 |Data Point|Meaning|
+|----------|-------|
 |forks|Number of people who have forked the github project|
 |open_issues_count|Number of open issues in the github issue tracker|
 |stargazers_count|Number of people who have "starred" the repository|
