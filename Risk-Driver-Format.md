@@ -30,10 +30,7 @@ Rules for running data collection to perform risk analysis:
 
 #Risk Data Types
 ## NUMBER
-`NUMBER` is a simple integer or decimal value based on it's meaning.
-
-## DATE
-`DATE` is 
+`NUMBER` is a simple integer or decimal value based on it's meaning. This type is also used to store dates and boolean (0: falsse, 1: true) 
 
 ## DISTRIBUTION
 A `DISTRIBUTION` is an array of decimal numbers, the sum of these numbers must be equal to one.
