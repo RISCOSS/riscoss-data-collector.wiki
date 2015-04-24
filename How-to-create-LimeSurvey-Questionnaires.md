@@ -86,21 +86,25 @@ A question where the user can choose only one answer from a set of answer option
  
 [[images/LimeSurvey/single_choice_list.png]]
 
-In order to create this kind of questions, we need to choice List (radio) in the field Question type. The indicator code used by the risk models is the alphanumeric text from the field Code (Figure 6).
+In order to create this kind of questions, we need to choice **List (radio)** in the field **Question type**. The indicator code used by the risk models is the alphanumeric text from the field **Code **.
  
-Figure 6. Creating List (radio) question
-Once the question is saved, we need to define the set of answer options ( ). Figure 7 shows the form where the answer option code contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number (see Table 2).
+[[images/LimeSurvey/single_choice_list_new.png]]
+
+Once the question is saved, we need to define the set of answer options ([[images/LimeSurvey/answers_button.png]]). Figure 7 shows the form where the answer option code contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number (see Table 2).
  
-Figure 7. Single choice question (List - radio) answer options
+[[images/LimeSurvey/single_choice_list_answers.png]]
+
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-•	One risk indicator:
-•	ID: CurrentSupply
-•	Value: 1, 2 , 3, 4 or 5 depending on the answer 
-5.2	Array
-Figure 8 shows a question where the user can choose one answer for more than one subquestions.
+* One risk indicator:
+* ID: CurrentSupply
+* Value: 1, 2 , 3, 4 or 5 depending on the answer 
+
+## Array
+A question where the user can choose one answer for more than one subquestions.
  
-Figure 8. Array question
-In order to create this kind of questions, we need to choice Array in the field Question type. The Code for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer (Figure 11).
+[[images/LimeSurvey/array.png]]
+
+In order to create this kind of questions, we need to choice **Array **in the field **Question type**. The **Code **for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer.
  
 Figure 9. Creating array question
 Once the question is saved, we need to define the set of subquestions ( ). Figure 10 shows the form where the subquestion Code contains indicator ID. 
