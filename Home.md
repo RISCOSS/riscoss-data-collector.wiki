@@ -10,7 +10,7 @@ This repository contains the "**external**" Risk Data Collectors, which store th
 * [[Data Collectors Protocol]]
 * [[Risk Driver Format]]
 
-# Information for the Modelers
+# Information for Modelers
 The data collectors are producing the data drivers than can be used in the risk models. The way to referer to the  risk drives is using the risk drivers IDs with an special format (see [[Risk Driver IDs]]).
 
 Each Risk Data Collector produces a set of risk drivers documented in:
