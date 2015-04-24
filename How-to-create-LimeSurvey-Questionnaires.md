@@ -1,6 +1,6 @@
 Contextual indicators used in the risk analysis are gathered using questionnaires to be filled by the user. These questionnaires are implemented using the LimeSurvey tool (www.limesurvey.org), one questionnaire can be associated to the platform layers. The platform collect all the contextual indicators defined in the layer they belong to.
 
-This tutorial includes the information needed to create new surveys in the LimeSurvey tool. The data from LimeSurvey is imported using the [[Risk Drivers from GitHub|LimeSurvey RDR]].
+This tutorial includes the information needed to create new surveys in the LimeSurvey tool. The data from LimeSurvey is imported using the LimeSurvey RDC.
 
 # Creating a LimeSurvey questionnaire
 For using customized LimeSurvey questionnaires, the user needs a LimeSurvey account and then s/he can manage the customized surveys to feed the RISCOSS platform with a different set of contextual indicators. RISCOSS platform only allows the configuration of one LimeSurvey account. Therefore, all the surveys used in the same RISCOSS deployment must be created in the same LimeSurvey account. 
@@ -33,7 +33,8 @@ In order to integrate a LimeSurvey survey in the RISCOSS platform, in the survey
 7. Save the changes.
 
 Once the survey is created and configured, it needs to be activated following the next steps:
-1. Activate the survey using the activation button ([[images/LimeSurvey/activation_button.png])
+
+1. Activate the survey using the activation button ([[images/LimeSurvey/activation_button.png]])
 2. There is no restriction about the activation settings, choose at your convenience, and click on the button **Save/Activate survey**.
 3. The survey is activated as open-access mode by default. The tool gives you the option to switch to closed-access mode (an invitation is needed). Do not use close-access mode. Therefore, click on button **No, thanks**.
 
@@ -41,36 +42,38 @@ Once the survey is created and configured, it needs to be activated following th
 In general, every question corresponds to a contextual indicator. The question codes are using to identify these indicators in the risk models.
 The risk analysis engine has the restriction that, only numeric indicators can be used by the risk models. Therefore, all the answers provided by the survey should be numbers. The LimeSurvey tool allows different kind of questions, this section provides some guidelines in order to configure this questions to generate only numeric answers. For each type of question, Table 1 is defining which is the identifier and the values that are going to be used by the platform. Some of the question types cannot be used in surveys to be imported by RISCOSS, these question types are included in Table 1 indicating in the first columns that Do not apply. Some of the not supported questions can be simulated using other type, when the simulation is possible, the third row indicates which kind of question can be used.
 Some question types allows to present an option for “other” (field **Option ‘other’**), this field cannot be used because then you do not have the control on the value for this answer.
-| |Indicator Identifier|Value|
-|Single choice questions||
+
+|   |Indicator Identifier|Value|
+|---|--------------------|-----|
+|_**Single choice questions**_|||
 |5 point choice|Question Code|1..5|
 |List (dropdown)|Question Code|Answer options code|
 |List (radio)|Question Code|Answer options code|
-|List with comment|Do not apply	|
-|Arrays||
+|List with comment|Do not apply	||
+|_**Arrays**_|||
 |Array|For each subquestion, Subquestion Code|Answer options code|
 |Array (10 point choice)|For each subquestion, Subquestion Code|1..10|
 |Array (5 point choice)|For each subquestion, Subquestion Code|1..5|
 |Array (Increase/Same/Decrease)|Do not apply|Simulate with Array|
 |Array (Numbers)|For each column (X-Scale), Y-Scale subquestion Code, one indicator per each Y-Scale subquestion<br>Only 1 column allowed (X-Scale subquestion)|The numeric answer|
-|Array (Texts)|Do not apply	||
+|Array (Texts)|Do not apply|||
 |Array (Yes/No/Uncertain)|Do not apply|Simulate with Array|
 |Array by column|For each column (X-Scale), Subquestion Code|Answer options code|
 |Array dual scales|Do not apply	|
-|Mark questions||
-|Date/Time|Do not apply	||
-|Equation|Do not apply	||
-|File upload|Do not apply||
+|_**Mark questions**_|||
+|Date/Time|Do not apply	|||
+|Equation|Do not apply	|||
+|File upload|Do not apply|||
 |Gender|Do not apply|Simulate with single choice, list (radio)|
 |Language switch|Do not apply|Simulate with List (dropdown)|
 |Multiple numerical input|For each subquestion,  Subquestion Code|Numerical answer|
 |Numerical input|Question Code|Numerical answer|
-|Ranking|Do not apply	||
+|Ranking|Do not apply|||
 |Yes/No|Do not apply|Simulate with single choice, list (radio)|
-|Text questions|Do not apply	||
-|Multiple choice questions||
+|Text questions|Do not apply|||
+|_**Multiple choice questions**_|||
 |Multiple choice|For each subquestion, Subquestion Code|Y/N translated to 1/0|
-|Multiple choice with comments|Do not apply	||
+|Multiple choice with comments|Do not apply|||
 
 The LimeSurvey tool is limited to only alphanumeric character for the questions and answers codes, the answers codes (non-numeric) are used as answers in some question types, in other question types the question code (non-numeric) is exported as the answer. Therefore, in order to get numeric answers we use a special set of question/answer codes, which the LimeSurvey DataCollector transforms in numbers when they correspond to answer values. 
 
@@ -86,16 +89,16 @@ A question where the user can choose only one answer from a set of answer option
  
 [[images/LimeSurvey/single_choice_list.png]]
 
-In order to create this kind of questions, we need to choice **List (radio)** in the field **Question type**. The indicator code used by the risk models is the alphanumeric text from the field **Code **.
+In order to create this kind of questions, we need to choice **List (radio)** in the field **Question type**. The indicator code used by the risk models is the alphanumeric text from the field **Code**.
  
 [[images/LimeSurvey/single_choice_list_new.png]]
 
-Once the question is saved, we need to define the set of answer options ([[images/LimeSurvey/answers_button.png]]). Figure 7 shows the form where the answer option code contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number.
+Once the question is saved, we need to define the set of answer options ([[images/LimeSurvey/answers_button.png]]). Next form is where the answer option code contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number.
  
 [[images/LimeSurvey/single_choice_list_answers.png]]
 
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-* One risk indicator:
+* One risk indicator
 * ID: CurrentSupply
 * Value: 1, 2 , 3, 4 or 5 depending on the answer 
 
@@ -104,7 +107,7 @@ A question where the user can choose one answer for more than one subquestions.
  
 [[images/LimeSurvey/array.png]]
 
-In order to create this kind of questions, we need to choice **Array **in the field **Question type**. The **Code **for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer.
+In order to create this kind of questions, we need to choice **Array** in the field **Question type**. The **Code** for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer.
  
 [[images/LimeSurvey/array_new.png]]
 
@@ -126,11 +129,11 @@ A question where the user can choose one number for more than one subquestions.
 
 [[images/LimeSurvey/array_numbers.png]]
 
-In order to create this kind of questions, we need to choice **Array (Numbers)** in the field **Question type**. The **Code **for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the user answer.
+In order to create this kind of questions, we need to choice **Array (Numbers)** in the field **Question type**. The **Code** for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the user answer.
  
 [[images/LimeSurvey/array_numbers_new.png]]
 
-Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_cols.png]]). Next form  iswhere the **Y-Scale Code** concatenated to character "**_**" and the **X-Scale Code** are indicator ID. These questions can be used to create a matrix, where Y-Scale are the rows and the X-Scale are the columns. The indicator values will be the answers (only numbers) for each cell.
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_cols.png]]). Next form  is where the **Y-Scale Code** concatenated to character "**_**" and the **X-Scale Code** are indicator ID. These questions can be used to create a matrix, where Y-Scale are the rows and the X-Scale are the columns. The indicator values will be the answers (only numbers) for each cell.
  
 [[images/LimeSurvey/array_numbers_subquestions.png]]
 
@@ -162,7 +165,7 @@ A question where the user can choose one number for more than one subquestions.
  
 [[images/LimeSurvey/numerical.png]]
 
-In order to create this kind of questions, we need to choice **Multiple numerical input** in the field **Question type**. The **Code **for this question is the indicator ID and the value is the numerical answer from the user.
+In order to create this kind of questions, we need to choice **Multiple numerical input** in the field **Question type**. The **Code** for this question is the indicator ID and the value is the numerical answer from the user.
  
 [[images/LimeSurvey/numerical_new.png]]
 
