@@ -1,4 +1,4 @@
-Risk Data Collectors are the main agents that are in charge of collecting risk data about the entities that are taken into account for the risk analysis, and to send it to the Risk Data Repository to be made available to the other components within the platform.
+Risk Data Collectors (RDC) are the main agents that are in charge of collecting risk drivers about the entities that are taken into account for the risk analysis, and to send it to the Risk Data Repository to be made available to the other components within the platform.
 
 Risk Data Collectors are independent components that can be implemented with any technology (e.g., by using scripting languages like Ruby, Python or Node.js or even with older languages like C).
 
@@ -8,7 +8,12 @@ This repository contains the "**external**" Risk Data Collectors, which store th
 
 # Guides/Tutorials for the Data Collector developers
 [[Data Collectors Protocol]]
+[[Risk Driver Format]]
 
 # Information for the Modelers
-The data collectors are producing the data inputs than can be used in the risk models. <br>
+The data collectors are producing the data drivers than can be used in the risk models. The way to referer to the  risk drives is using the risk drivers IDs with an special format (see [[Risk Driver IDs]]).
+
+Each Risk Data Collector produces a set of risk drivers documented in:
+[[GitHub API RDC]]<br>
+[[Maven RDC]]<br>
 [[LimeSurvey RDC]]
