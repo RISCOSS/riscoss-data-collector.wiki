@@ -6,14 +6,14 @@ Risk Data Collectors fall into two sub-groups. There are the so-called "**extern
 
 This repository contains the "**external**" Risk Data Collectors, which store their data using the REST API (see [[Risk Data Collectors REST API]]).
 
-# Guides/Tutorials for the Data Collector developers
-[[Data Collectors Protocol]]<br>
-[[Risk Driver Format]]<br>
+# Guides/Tutorials for Developers
+* [[Data Collectors Protocol]]
+* [[Risk Driver Format]]
 
 # Information for the Modelers
 The data collectors are producing the data drivers than can be used in the risk models. The way to referer to the  risk drives is using the risk drivers IDs with an special format (see [[Risk Driver IDs]]).
 
-Each Risk Data Collector produces a set of risk drivers documented in:<br>
-[[GitHub API RDC]]<br>
-[[Maven RDC]]<br>
-[[LimeSurvey RDC]]<br>
+Each Risk Data Collector produces a set of risk drivers documented in:
+* [[GitHub API RDC]]
+* [[Maven RDC]]
+* [[LimeSurvey RDC]]
