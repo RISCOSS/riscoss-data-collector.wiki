@@ -1,12 +1,11 @@
 [[RISCOSS Data Collectors|Home]]
 
-**Developers** <br>
-[[Data Collectors Protocol]]<br>
-[[Risk Driver Format]]<br>
+**Developers**
+* [[Data Collectors Protocol]]
+* [[Risk Driver Format]]
 
-**Modelers**<br>
-[[Risk Driver IDs]]<br>
-
-[[GitHub API RDC]]<br>
-[[Maven RDC]]<br>
-[[LimeSurvey RDC]]
+**Modelers**
+* [[Risk Driver IDs]]
+* [[GitHub API RDC]]
+* [[Maven RDC]]<br>
+* [[LimeSurvey RDC]]
