@@ -81,7 +81,7 @@ The LimeSurvey tool is limited to only alphanumeric character for the questions 
 
 # Question Examples
 This section contains some examples using different type of questions and how the answers are imported by the platform.
-##Single choice - List (radio)
+## Single choice - List (radio)
 A question where the user can choose only one answer from a set of answer options.
  
 [[images/LimeSurvey/single_choice_list.png]]
@@ -90,7 +90,7 @@ In order to create this kind of questions, we need to choice **List (radio)** in
  
 [[images/LimeSurvey/single_choice_list_new.png]]
 
-Once the question is saved, we need to define the set of answer options ([[images/LimeSurvey/answers_button.png]]). Figure 7 shows the form where the answer option code contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number (see Table 2).
+Once the question is saved, we need to define the set of answer options ([[images/LimeSurvey/answers_button.png]]). Figure 7 shows the form where the answer option code contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number.
  
 [[images/LimeSurvey/single_choice_list_answers.png]]
 
@@ -106,33 +106,41 @@ A question where the user can choose one answer for more than one subquestions.
 
 In order to create this kind of questions, we need to choice **Array **in the field **Question type**. The **Code **for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer.
  
-Figure 9. Creating array question
-Once the question is saved, we need to define the set of subquestions ( ). Figure 10 shows the form where the subquestion Code contains indicator ID. 
+[[images/LimeSurvey/array_new.png]]
+
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_button.png]]). Next form is where the **subquestion Code** contains indicator ID. 
+
+[[images/LimeSurvey/array_subquestions.png]]
  
-Figure 10. Multiple choice subquestions
-Once the subquestions are saved, we need to define the set of answer options ( ). Figure 11 shows the form where the answer option Code contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number (see Table 2).
+Once the subquestions are saved, we need to define the set of answer options ([[images/LimeSurvey/answers_button.png]]). Next form is where the **answer option Code** contains the values that we want to import as answers. Notice that the answer option codes are using the special non-numeric values that will be translated tby the LimeSurvey data collector into number (see table avobe).
  
-Figure 11. Array answer options
+[[images/LimeSurvey/array_answers.png]]
+
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-•	4 risk indicators, one per each subquestion.
-•	ID: the subquestion code (SkillCommunication, SkillRelease, SkillPatch, and SkillLegal).
-•	Value: 0 if the user choices Low, 0.5 if Medium and 1 if High.
-5.3	Array (Numbers)
-Figure 12 shows a question where the user can choose one number for more than one subquestions.
+* 4 risk indicators, one per each subquestion.
+* ID: the subquestion code (SkillCommunication, SkillRelease, SkillPatch, and SkillLegal).
+* Value: 0 if the user choices Low, 0.5 if Medium and 1 if High.
+
+## Array (Numbers)
+A question where the user can choose one number for more than one subquestions.
+
+[[images/LimeSurvey/array_numbers.png]]
+
+In order to create this kind of questions, we need to choice **Array (Numbers)** in the field **Question type**. The **Code **for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the user answer.
  
-Figure 12. Array (Numbers) question
-In order to create this kind of questions, we need to choice Array (Numbers) in the field Question type. The Code for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the user answer.
+[[images/LimeSurvey/array_numbers_new.png]]
+
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_cols.png]]). Next form  iswhere the **Y-Scale Code** concatenated to character "**_**" and the **X-Scale Code** are indicator ID. These questions can be used to create a matrix, where Y-Scale are the rows and the X-Scale are the columns. The indicator values will be the answers (only numbers) for each cell.
  
-Figure 13. Creating array question
-Once the question is saved, we need to define the set of subquestions ( ). Figure 14 shows the form where the Y-Scale Code concatenated to character “_” and the X-Scale Code are indicator ID. These questions can be used to create a matrix, where Y-Scale are the rows and the X-Scale are the columns. The indicator values will be the answers (only numbers) for each cell.
- 
-Figure 14. Array (Numbers) subquestions
+[[images/LimeSurvey/array_numbers_subquestions.png]]
+
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-•	17 risk indicators, one per each Y-Scale (only one X-Scale). 
-•	ID: the Y-Scale subquestion code + ”_” + X-Scale subquestion code (NAGPLThree_Comp, NArtisticTwo_Comp, NASLOne_Comp, NASLTwo_Comp,….).
-•	Value: The 17 numeric values entered by the user.
-5.4	Multiple numerical input
-Figure 15 shows a question where the user can choose one number for more than one subquestions.
+* 17 risk indicators, one per each Y-Scale (only one X-Scale). 
+* ID: the Y-Scale subquestion code + ”_” + X-Scale subquestion code (NAGPLThree_Comp, NArtisticTwo_Comp, NASLOne_Comp, NASLTwo_Comp,….).
+*Value: The 17 numeric values entered by the user.
+
+## Multiple numerical input
+A question where the user can choose one number for more than one subquestions.
  
 Figure 15. Multiple numerical input question
 In order to create this kind of questions, we need to choice Multiple numerical input in the field Question type (Figure 16). The Code for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer from the user.
