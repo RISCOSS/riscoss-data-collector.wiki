@@ -4,9 +4,10 @@ Risk Data Collectors are independent components that can be implemented with any
 
 Risk Data Collectors fall into two sub-groups. There are the so-called "**external**" Risk Data Collectors, i.e. those which are invoked from outside of the Domain Manager, perhaps by third parties such as Open Source Community members who want to provide data about their project to the RISCOSS Platform and there are the so-called "**internal**" Risk Data Collectors which are included in the platform and made available to be activated and configured when a project is registered in the Domain Manager and then are invoked directly and periodically from the Data Collector Manager within the Domain Manager.
 
-This repository contains the "**external**" Risk Data Collectors, which store their data using the REST API (see [[Risk Data Collectors REST API]]).
+This repository contains the "**external**" Risk Data Collectors, which store their data using the REST API.
 
 # Guides/Tutorials for Developers
+* [[Risk Data Collectors REST API]]
 * [[Data Collectors Protocol]]
 * [[Risk Driver Format]]
 
