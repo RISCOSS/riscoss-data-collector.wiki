@@ -98,9 +98,9 @@ Once the question is saved, we need to define the set of answer options ([[image
 [[images/LimeSurvey/single_choice_list_answers.png]]
 
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-* One risk indicator
-* ID: CurrentSupply
-* Value: 1, 2 , 3, 4 or 5 depending on the answer 
+* _**1 risk indicator**_
+* _**ID**_: CurrentSupply
+* _**Value**_: 1, 2 , 3, 4 or 5 depending on the answer 
 
 ## Array
 A question where the user can choose one answer for more than one subquestions.
@@ -111,7 +111,7 @@ In order to create this kind of questions, we need to choice **Array** in the fi
  
 [[images/LimeSurvey/array_new.png]]
 
-Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_button.png]]). Next form is where the **subquestion Code** contains indicator ID. 
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_button.png]]). Next form is where the **subquestion Code** contains indicator ID. 
 
 [[images/LimeSurvey/array_subquestions.png]]
  
@@ -120,9 +120,9 @@ Once the subquestions are saved, we need to define the set of answer options ([[
 [[images/LimeSurvey/array_answers.png]]
 
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-* 4 risk indicators, one per each subquestion.
-* ID: the subquestion code (SkillCommunication, SkillRelease, SkillPatch, and SkillLegal).
-* Value: 0 if the user choices Low, 0.5 if Medium and 1 if High.
+* _**4 risk indicators**_, one per each subquestion.
+* _**ID**_: the subquestion code (SkillCommunication, SkillRelease, SkillPatch, and SkillLegal).
+* _**Value**_: 0 if the user choices Low, 0.5 if Medium and 1 if High.
 
 ## Array (Numbers)
 A question where the user can choose one number for more than one subquestions.
@@ -133,14 +133,14 @@ In order to create this kind of questions, we need to choice **Array (Numbers)**
  
 [[images/LimeSurvey/array_numbers_new.png]]
 
-Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_cols.png]]). Next form  is where the **Y-Scale Code** concatenated to character "**_**" and the **X-Scale Code** are indicator ID. These questions can be used to create a matrix, where Y-Scale are the rows and the X-Scale are the columns. The indicator values will be the answers (only numbers) for each cell.
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_cols_button.png]]). Next form  is where the **Y-Scale Code** concatenated to character "**_**" and the **X-Scale Code** are indicator ID. These questions can be used to create a matrix, where Y-Scale are the rows and the X-Scale are the columns. The indicator values will be the answers (only numbers) for each cell.
  
 [[images/LimeSurvey/array_numbers_subquestions.png]]
 
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-* 17 risk indicators, one per each Y-Scale (only one X-Scale). 
-* ID: the Y-Scale subquestion code + ”_” + X-Scale subquestion code (NAGPLThree_Comp, NArtisticTwo_Comp, NASLOne_Comp, NASLTwo_Comp,….).
-*Value: The 17 numeric values entered by the user.
+* _**17 risk indicators**_, one per each Y-Scale (only one X-Scale). 
+* _**ID**_: the Y-Scale subquestion code + ”_” + X-Scale subquestion code (NAGPLThree_Comp, NArtisticTwo_Comp, NASLOne_Comp, NASLTwo_Comp,….).
+* _**Value**_: The 17 numeric values entered by the user.
 
 ## Multiple numerical input
 A question where the user can choose one number for more than one subquestions.
@@ -151,14 +151,14 @@ In order to create this kind of questions, we need to choice **Multiple numerica
  
 [[images/LimeSurvey/multiple_numerical_new.png]]
 
-Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_cols.png]]). Next form is where the **subquestion Code** is the indicator ID. The indicator values are the numerical answers for each subquestion.
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_button.png]]). Next form is where the **subquestion Code** is the indicator ID. The indicator values are the numerical answers for each subquestion.
  
 [[images/LimeSurvey/multiple_numerical_subquestions.png]]
 
 Once the user submit the survey, the LimeSurvey data colector will retrieve:
-* 17 risk indicators, one per each subquestion.
-* ID: the Y-Scale subquestion code (NAGPLThreeComp, NArtisticTwoComp, NASLOneComp, NASLTwoComp,….).
-* Value: The 17 numeric values entered by the user.
+* _**17 risk indicators**_, one per each subquestion.
+* _**ID**_: the Y-Scale subquestion code (NAGPLThreeComp, NArtisticTwoComp, NASLOneComp, NASLTwoComp,….).
+* _**Value**_: The 17 numeric values entered by the user.
 
 ## Numerical input
 A question where the user can choose one number for more than one subquestions.
@@ -170,9 +170,9 @@ In order to create this kind of questions, we need to choice **Multiple numerica
 [[images/LimeSurvey/numerical_new.png]]
 
 Once the user submit the survey, the LimeSurvey data colector will retrieve:
-* 1 risk indicator.
-* ID: NLicenses
-* Value: The numeric value entered by the user.
+* _**1 risk indicator**_.
+* **_ID_**: NLicenses
+* _**Value**_: The numeric value entered by the user.
 
 ## Multi-choice
 A question where the user can choose more than one answer from a set of answer options.
@@ -183,11 +183,11 @@ In order to create this kind of questions, we need to choice **Multipe choice** 
  
 [[images/LimeSurvey/multiple_choice_new.png]]
 
-Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_button.png]]). Form where the subquestion code contains indicator ID. In this case, the answers will be Y or N and the LimeSurvey data collector translate them into 1 or 0.
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_button.png]]). Form where the subquestion code contains indicator ID. In this case, the answers will be Y or N and the LimeSurvey data collector translate them into 1 or 0.
  
 [[images/LimeSurvey/multiple_choice_subquestions.png]]
 
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-* 6 risk indicators, one per each subquestion.
-* ID: the subquestion code (StrategyIntegration, StrategyInitiative, StrategyFork, StrategyTakeover, StrategyAcquisition and StrategyRelease).
-* Value: 1 if the user checks the subquestion and 0 if not.
+* _**6 risk indicators**_, one per each subquestion.
+* _**ID**_: the subquestion code (StrategyIntegration, StrategyInitiative, StrategyFork, StrategyTakeover, StrategyAcquisition and StrategyRelease).
+* _**Value**_: 1 if the user checks the subquestion and 0 if not.
