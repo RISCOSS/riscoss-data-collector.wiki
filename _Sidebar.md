@@ -5,7 +5,7 @@
 * [[Risk Driver Format]]
 
 **Modelers**
-* [[How to use the Risk Drivers IDs|Risk Driver IDs]]
-* [[Ris Drivers from GitHub|GitHub API RDC]]
+* [[How to use Risk Drivers IDs|Risk Driver IDs]]
+* [[Risk Drivers from GitHub|GitHub API RDC]]
 * [[Risk Drivers from Maven|Maven RDC]]<br>
 * [[Risk Drivers from LimeSurvey|LimeSurvey RDC]]
