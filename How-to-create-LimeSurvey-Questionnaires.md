@@ -20,3 +20,19 @@ Once a survey is selected, using the list in the LimeSurvey tool main menu or cl
 The question can be added to any of the question groups, using the **Add** new question to group option ([[images/LimeSurvey/detailed_list_button.png]]) in the questions menu.
  
 [[images/LimeSurvey/questions_menu.png]]
+
+# Configuring the LimeSurvey questionnaire
+In order to integrate a LimeSurvey survey in the RISCOSS platform, in the survey needs to be configured to send a notification when a user submits a survey, following the next steps:
+
+1. Select the survey, using the list in the LimeSurvey tool main menu or clicking on the survey name in the list.
+2. Use **Edit the text elements** option in the **Survey properties** menu ([[images/LimeSurvey/edit_button.png]])
+3. Fill the field **End URL** with the platform URL that is going to receive the notification. This URL contains the code to run the LimeSurvey datacollector.
+4. When the text elements are saved, use the **General settings** option in the **Survey properties** menu ([[images/LimeSurvey/edit_button.png]])
+5. Select the **Presentation & Navigation** tab
+6. Select **Yes** for the field **Automatically load URL when survey complete?**
+7. Save the changes.
+
+Once the survey is created and configured, it needs to be activated following the next steps:
+1. Activate the survey using the activation button ([[images/LimeSurvey/activation_button.png])
+2. There is no restriction about the activation settings, choose at your convenience, and click on the button **Save/Activate survey**.
+3. The survey is activated as open-access mode by default. The tool gives you the option to switch to closed-access mode (an invitation is needed). Do not use close-access mode. Therefore, click on button **No, thanks**
