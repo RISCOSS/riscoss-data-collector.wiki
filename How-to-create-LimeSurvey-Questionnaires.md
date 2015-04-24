@@ -142,39 +142,49 @@ Once the user submit the survey, the LimeSurvey data collector will retrieve:
 ## Multiple numerical input
 A question where the user can choose one number for more than one subquestions.
  
-Figure 15. Multiple numerical input question
-In order to create this kind of questions, we need to choice Multiple numerical input in the field Question type (Figure 16). The Code for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer from the user.
+[[images/LimeSurvey/multiple_numerical.png]]
+
+In order to create this kind of questions, we need to choice **Multiple numerical input** in the field** Question type**. The **Code **for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, and the value depends on the answer from the user.
  
-Figure 16. Creating multiple numerical input question
-Once the question is saved, we need to define the set of subquestions ( ). Figure 17 shows the form where the subquestion Code is the indicator ID. The indicator values are the numerical answers for each subquestion.
+[[images/LimeSurvey/multiple_numerical_new.png]]
+
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_cols.png]]). Next form is where the **subquestion Code** is the indicator ID. The indicator values are the numerical answers for each subquestion.
  
-Figure 17. Multiple numerical input subquestions
+[[images/LimeSurvey/multiple_numerical_subquestions.png]]
+
 Once the user submit the survey, the LimeSurvey data colector will retrieve:
-•	17 risk indicators, one per each subquestion.
-•	ID: the Y-Scale subquestion code (NAGPLThreeComp, NArtisticTwoComp, NASLOneComp, NASLTwoComp,….).
-•	Value: The 17 numeric values entered by the user.
-5.5	Numerical input
-Figure 20 shows a question where the user can choose one number for more than one subquestions.
+* 17 risk indicators, one per each subquestion.
+* ID: the Y-Scale subquestion code (NAGPLThreeComp, NArtisticTwoComp, NASLOneComp, NASLTwoComp,….).
+* Value: The 17 numeric values entered by the user.
+
+## Numerical input
+A question where the user can choose one number for more than one subquestions.
  
-Figure 18. Numerical input question
-In order to create this kind of questions, we need to choice Multiple numerical input in the field Question type (Figure 19. The Code for this question is the indicator ID and the value is the numerical answer from the user.
+[[images/LimeSurvey/numerical.png]]
+
+In order to create this kind of questions, we need to choice **Multiple numerical input** in the field **Question type**. The **Code **for this question is the indicator ID and the value is the numerical answer from the user.
  
-Figure 19. Creating numerical input question
+[[images/LimeSurvey/numerical_new.png]]
+
 Once the user submit the survey, the LimeSurvey data colector will retrieve:
-•	1 risk indicator.
-•	ID: NLicenses
-•	Value: The numeric value entered by the user.
-5.6	Multi-choice
-Figure 20 shows a question where the user can choose more than one answer from a set of answer options.
+* 1 risk indicator.
+* ID: NLicenses
+* Value: The numeric value entered by the user.
+
+## Multi-choice
+A question where the user can choose more than one answer from a set of answer options.
  
-Figure 20. Multi-choice question
-In order to create this kind of questions, we need to choice Multipe choice in the field Question type. The code for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, indicating yes or no (1 or 0) if the option is selected (Figure 21).
+[[images/LimeSurvey/multiple_choice.png]]
+
+In order to create this kind of questions, we need to choice **Multipe choice** in the field **Question type**. The code for this question is not used as an indicator, for this kind of questions there are one indicator for each subquestion, indicating yes or no (1 or 0) if the option is selected.
  
-Figure 21. Creating multiple choice question
-Once the question is saved, we need to define the set of subquestions ( ). Figure 22 shows the form where the subquestion code contains indicator ID. In this case, the answers will be Y or N and the LimeSurvey data collector translate them into 1 or 0 (see Table 2).
+[[images/LimeSurvey/multiple_choice_new.png]]
+
+Once the question is saved, we need to define the set of subquestions ([[images/LimeSurvey/subquestions_rows_button.png]]). Form where the subquestion code contains indicator ID. In this case, the answers will be Y or N and the LimeSurvey data collector translate them into 1 or 0.
  
-Figure 22. Multiple choice subquestions
+[[images/LimeSurvey/multiple_choice_subquestions.png]]
+
 Once the user submit the survey, the LimeSurvey data collector will retrieve:
-•	6 risk indicators, one per each subquestion.
-•	ID: the subquestion code (StrategyIntegration, StrategyInitiative, StrategyFork, StrategyTakeover, StrategyAcquisition and StrategyRelease).
-•	Value: 1 if the user checks the subquestion and 0 if not.
+* 6 risk indicators, one per each subquestion.
+* ID: the subquestion code (StrategyIntegration, StrategyInitiative, StrategyFork, StrategyTakeover, StrategyAcquisition and StrategyRelease).
+* Value: 1 if the user checks the subquestion and 0 if not.
