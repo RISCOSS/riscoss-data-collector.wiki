@@ -37,7 +37,11 @@ default value of the parameter, and also to specify whether a given parameter is
 - **print on the standard output** (stdout) the output of all the above functions; this is done by specifying the -print flag on the command line
 - **send the retrieved data over the network**, directly to the RDR's REST API; this is done by specifying the -rdr=`<url>` argument on the command line.
 
-All results from the configuration requests are wrapped in the beginning tag `-BEGIN CONFIGURATION DATA-` and the ending tag `-END CONFIGURATION DATA-`. Anything before the beginning tag or after the ending tag will be ignored. Between these tags shall be a JSON object.
+All results from the configuration requests are wrapped in the beginning tag 
+`-BEGIN CONFIGURATION DATA-`
+ and the ending tag 
+`-END CONFIGURATION DATA-`
+Anything before the beginning tag or after the ending tag will be ignored. Between these tags shall be a JSON object.
 
 # riscoss-rdc-app
 
