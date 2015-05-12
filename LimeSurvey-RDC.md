@@ -1,4 +1,4 @@
-Since _LimeSurvey™_ is highly flexible in what types of surveys can be implemented, this single _Survey based Risk Data Collector_ can be seen as a "meta" collector, in that is can collect any type of user input collectable from _LimeSurvey™_ ([[Creating LimeSurvey Questionnaires]] provide instructions to create surveys compatible with this RDR). 
+Since _LimeSurvey™_ is highly flexible in what types of surveys can be implemented, this single _Survey based Risk Data Collector_ can be seen as a "meta" collector, in that is can collect any type of user input collectable from _LimeSurvey™_ ([Creating LimeSurvey Questionnaires](https://github.com/RISCOSS/riscoss-data-collector/wiki/How-to-create-LimeSurvey-Questionnaires) provide instructions to create surveys compatible with this RDR). 
 
 The _LimeSurvey™ Survey based Risk Data Collector_ requires 4 input values in addition to the mandatory "targetEntity" input value. They are as follows:
 
