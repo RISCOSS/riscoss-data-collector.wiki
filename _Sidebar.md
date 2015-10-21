@@ -14,4 +14,4 @@
 
 ###Others
 [RISCOSS](https://github.com/RISCOSS/riscoss-platform-core/wiki)<br>
-[Risk Models](https://github.com/RISCOSS/riscoss-corporate/wiki)<br>
+[Risk Models](https://github.com/RISCOSS/riscoss-risk-modeling/wiki)<br>
