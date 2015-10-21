@@ -13,5 +13,6 @@
 <br>[[How to create LimeSurvey Questionnaires]]<br>
 
 ###Others
-[RISCOSS](https://github.com/RISCOSS/riscoss-platform-core/wiki)<br>
+[RISCOSS Corporate](https://github.com/RISCOSS/riscoss-corporate/wiki)<br>
+[RISCOSS GithubAnalizer](https://github.com/RISCOSS/riscoss-githubanalyzer/wiki)<br>
 [Risk Models](https://github.com/RISCOSS/riscoss-risk-modeling/wiki)<br>
