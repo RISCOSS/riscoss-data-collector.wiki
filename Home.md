@@ -7,6 +7,7 @@ Risk Data Collectors fall into two sub-groups. There are the so-called "**extern
 This repository contains the "**external**" Risk Data Collectors, which store their data using the REST API.
 
 # Guides/Tutorials for Developers
+* [[How to create a Data Collector]]
 * [[Risk Data Collectors REST API]]
 * [[Data Collectors Protocol]]
 * [[Risk Driver Format]]
@@ -18,4 +19,3 @@ Each Risk Data Collector produces a set of risk drivers documented in:
 * [[Risk Drivers from GitHub API|GitHub API RDC]]
 * [[Risk Drivers from Maven|Maven RDC]]
 * [[Risk Drivers from LimeSurvey|LimeSurvey RDC]]
-* [[How to create LimeSurvey Questionnaires]]<br>
