@@ -1,7 +1,6 @@
 [[RISCOSS Data Collectors|Home]]<br>
 
 ###Developers
-[[How to contribute]]<br>
 [[How to create a Data Collector]]<br>
 [[Risk Data Collectors REST API]]<br>
 [[Data Collectors Protocol]]<br>
